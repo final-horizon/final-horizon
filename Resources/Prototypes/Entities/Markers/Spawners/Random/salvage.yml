@@ -61,19 +61,6 @@
       - id: MiningDrill
     offset: 0.0
 
-- type: entityTable
-  id: SalvageMobTable
-  table: !type:GroupSelector
-    children:
-    - id: MobCarpSalvage
-      weight: 5
-    - id: MobTickSalvage
-      weight: 3
-    - id: MobSharkSalvage
-      weight: 2.5
-    - id: PlushieCarp
-    - id: DehydratedSpaceCarp
-
 - type: entity
   parent: MarkerBase
   name: Salvage Mob Spawner

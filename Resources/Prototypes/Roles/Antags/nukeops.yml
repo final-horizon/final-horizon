@@ -124,7 +124,6 @@
     outerClothing: ClothingOuterHardsuitSyndie
     shoes: ClothingShoesBootsCombatFilled
     id: SyndiOperativePDA
-    pocket2: PlushieCarp
     belt: ClothingBeltMilitaryWebbing
   storage:
     back:
