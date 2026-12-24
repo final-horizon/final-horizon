@@ -100,6 +100,8 @@
         - id: WeaponPistolMk58
           weight: 1.5
         - id: FoamCrossbow
+        - id: WeaponRifleFoam
+          weight: 0.5
         - id: WeaponPistolFlintlock
           weight: 2
         - id: WeaponShotgunBlunderbuss

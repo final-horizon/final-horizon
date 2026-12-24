@@ -164,9 +164,9 @@ public sealed partial class WallStainOverlay : Overlay
 
             if (!_transformQuery.TryGetComponent(uid, out var xform))
                 continue;
-            // dallas can u make this pick from the whole folder instead of just one
-            var state = string.IsNullOrEmpty(stain.StainState) ? "smear-0" : stain.StainState;
-            var rsiSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Fluids/smear.rsi"), state);
+
+            var state = string.IsNullOrEmpty(stain.StainState) ? "splatter" : stain.StainState;
+            var rsiSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Effects/crayondecals.rsi"), state);
 
             Texture? texture;
             try
@@ -177,7 +177,7 @@ public sealed partial class WallStainOverlay : Overlay
             {
                 try
                 {
-                    var fallbackSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Fluids/smear.rsi"), "smear-4");
+                    var fallbackSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Effects/crayondecals.rsi"), "splatter");
                     texture = _spriteSystem.GetFrame(fallbackSpec, realTime);
                 }
                 catch (Exception)
