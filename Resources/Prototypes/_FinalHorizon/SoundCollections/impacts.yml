@@ -71,4 +71,13 @@
 - type: soundCollection
   id: BulletMiss
   files:
-  - /Audio/_FinalHorizon/Effects/impact/whiz-supersonic.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/whiz-supersonic.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_01.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_02.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_03.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_04.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_05.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_06.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_07.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_08.ogg
+  - /Audio/_FinalHorizon/Effects/whizzcrack/subsonic_09.ogg
