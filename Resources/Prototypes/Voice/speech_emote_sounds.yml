@@ -4,6 +4,59 @@
   #params: # FH
   #  variation: 0.125 # FH
   sounds:
+    FHRussianGrenade:
+      collection: FHRussianGrenade
+      params:
+        variation: 0.01 # FH end
+    FHRussianReloading:
+      collection: FHRussianReloading
+      params:
+        variation: 0.01 # FH end
+    FHRussianMoving:
+      collection: FHRussianMoving
+      params:
+        variation: 0.01 # FH end
+    FHRussianMandown:
+      collection: FHRussianMandown
+      params:
+        variation: 0.01 # FH end
+    FHRussianKill:
+      collection: FHRussianKill
+      params:
+        variation: 0.01 # FH end
+    FHRussianIntimidate:
+      collection: FHRussianIntimidate
+      params:
+        variation: 0.01 # FH end
+    FHEnglishGrenade:
+      collection: FHEnglishGrenade
+      params:
+        variation: 0.01 # FH end
+    FHEnglishReloading:
+      collection: FHEnglishReloading
+      params:
+        variation: 0.01 # FH end
+    FHEnglishMoving:
+      collection: FHEnglishMoving
+      params:
+        variation: 0.01 # FH end
+    FHEnglishMandown:
+      collection: FHEnglishMandown
+      params:
+        variation: 0.01 # FH end
+    FHEnglishKill:
+      collection: FHEnglishKill
+      params:
+        variation: 0.01 # FH end
+    FHEnglishIntimidate:
+      collection: FHEnglishIntimidate
+      params:
+        variation: 0.01 # FH end
+
+
+
+
+
     Scream:
       collection: FHMaleScream # FH start
       params:

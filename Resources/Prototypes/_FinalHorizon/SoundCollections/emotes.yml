@@ -23,3 +23,154 @@
     - /Audio/_FinalHorizon/Voice/Gasp/gasp_male7.ogg
     - /Audio/_FinalHorizon/Voice/Gasp/gasp_male8.ogg
     - /Audio/_FinalHorizon/Voice/Gasp/gasp_male9.ogg
+
+
+
+# Russian
+
+- type: soundCollection
+  id: FHRussianGrenade
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/fragout1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/fragout2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/fragout3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/fragout4.ogg
+  - /Audio/_FinalHorizon/Voice/RU/fragout8.mp3
+  - /Audio/_FinalHorizon/Voice/RU/fragout11.ogg
+
+#- type: soundCollection
+#  id: FHRussianMedic       didnt have any
+#  files:
+
+- type: soundCollection
+  id: FHRussianIntimidate
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/intimidate1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/intimidate2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/intimidate3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/intimidate4.ogg
+  - /Audio/_FinalHorizon/Voice/RU/intimidate5.ogg
+
+- type: soundCollection
+  id: FHRussianKill
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/kill1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill4.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill5.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill6.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill7.ogg
+  - /Audio/_FinalHorizon/Voice/RU/kill8.ogg
+  - /Audio/_FinalHorizon/Voice/RU/killswear1.ogg
+
+- type: soundCollection
+  id: FHRussianMandown
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/mandown1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/mandown2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/mandown3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/mandown4.ogg
+
+- type: soundCollection
+  id: FHRussianMoving
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/moving1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/moving2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/moving3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/moving4.ogg
+  - /Audio/_FinalHorizon/Voice/RU/moving5.ogg
+  - /Audio/_FinalHorizon/Voice/RU/moving6.ogg
+
+- type: soundCollection
+  id: FHRussianReloading
+  files:
+  - /Audio/_FinalHorizon/Voice/RU/reloading15.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading1.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading2.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading3.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading4.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading5.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading6.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading7.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading8.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading9.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading10.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading11.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading12.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading13.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading14.ogg
+  - /Audio/_FinalHorizon/Voice/RU/reloading15.ogg
+
+######
+
+# ENG
+
+- type: soundCollection
+  id: FHEnglishIntimidate
+  files:
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate2.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate3.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate4.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate5.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/intimidate7.ogg
+
+- type: soundCollection
+  id: FHEnglishKill
+  files:
+  - /Audio/_FinalHorizon/Voice/ENG/kill1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill2.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill3.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill4.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill5.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill6.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill7.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/kill8.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/killswear1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/killswear2.ogg
+
+- type: soundCollection
+  id: FHEnglishMandown
+  files:
+  - /Audio/_FinalHorizon/Voice/ENG/mandown1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown2.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown3.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown4.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown5.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown6.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/mandown7.ogg
+
+- type: soundCollection
+  id: FHEnglishMoving
+  files:
+  - /Audio/_FinalHorizon/Voice/ENG/moving1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/moving2.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/moving3.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/moving4.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/moving5.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/moving6.ogg
+
+- type: soundCollection
+  id: FHEnglishReloading
+  files:
+  - /Audio/_FinalHorizon/Voice/ENG/reloading15.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading1.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading2.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading3.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading4.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading5.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading6.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading7.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading8.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading9.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading10.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading11.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading12.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading13.ogg
+  - /Audio/_FinalHorizon/Voice/ENG/reloading14.ogg
+
+
+
+
