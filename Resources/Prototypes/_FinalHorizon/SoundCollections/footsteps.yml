@@ -13,42 +13,48 @@
 - type: soundCollection
   id: FHFootstepConcrete
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete4.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete5.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete6.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete7.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/concrete8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete5.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete6.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete7.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete9.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete10.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/concrete11.ogg
 
 - type: soundCollection
   id: FHFootstepDirt
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt4.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt5.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt6.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt7.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/dirt8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt5.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt6.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt7.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt9.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt10.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/dirt11.ogg
 
 - type: soundCollection
   id: FHFootstepMetal
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/metal1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metal2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metal3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metal4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metal1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metal2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metal3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metal4.ogg
 
 - type: soundCollection
   id: FHFootstepMetalGrate
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/metalgrate1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metalgrate2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metalgrate3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/metalgrate4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metalgrate1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metalgrate2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metalgrate3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/metalgrate4.ogg
 
 - type: soundCollection
   id: FHFootstepSnow
@@ -65,34 +71,34 @@
 - type: soundCollection
   id: FHFootstepTile
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/tile1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/tile2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/tile3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/tile4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/tile1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/tile2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/tile3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/tile4.ogg
 
 - type: soundCollection
   id: FHFootstepWade # wading through water
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade4.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade5.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade6.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade7.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wade8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade5.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade6.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade7.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wade8.ogg
 
 - type: soundCollection
   id: FHFootstepWood
   files:
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood1.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood2.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood3.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood4.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood5.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood6.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood7.ogg
-  - /Audio/_FinalHorizon/Effects/Footsteps/wood8.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood1.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood2.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood3.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood4.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood5.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood6.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood7.ogg
+  - /Audio/_FinalHorizon/Effects/FootstepsNu/wood8.ogg
 
 - type: soundCollection
   id: FHStickBreak
