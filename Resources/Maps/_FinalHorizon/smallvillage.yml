@@ -71,6 +71,7 @@ entities:
   entities:
   - uid: 1
     components:
+    - type: CP14CloudShadows
     - type: MetaData
       name: Small Village
     - type: Transform

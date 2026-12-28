@@ -14,6 +14,7 @@ using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using Content.Shared.Maps;
+using Content.Shared._CE.DayCycle;
 
 namespace Content.Client.Overlays;
 
@@ -84,7 +85,13 @@ public sealed partial class StencilOverlay : Overlay
 
         args.WorldHandle.UseShader(null);
         args.WorldHandle.SetTransform(Matrix3x2.Identity);
+
+        if (_entManager.TryGetComponent<CP14CloudShadowsComponent>(mapUid, out var shadows))
+        {
+                DrawCloudShadows(args, shadows, invMatrix);
+        }
     }
+
 
     protected override void DisposeBehavior()
     {
