@@ -3,7 +3,7 @@
   name: Grenade
   category: Faction
   available: false
-  chatMessages: ["spots a grenade!"]
+  chatMessages: ["calls out!"]
   chatTriggers:
   - grenade
   - nade
@@ -79,10 +79,10 @@
   name: Grenade
   category: Faction
   available: false
-  chatMessages: ["spots a grenade!"]
+  chatMessages: ["calls out!"]
   chatTriggers:
-  - grenade
-  - nade
+  - 643264364
+  - 345345
   icon:
     sprite: _FinalHorizon/Objects/Weapons/Grenades/rdg5.rsi
     state: icon
@@ -94,7 +94,7 @@
   available: false
   chatMessages: ["calls out!"]
   chatTriggers:
-  - reloads
+  - 253235253253
   icon:
     sprite: _FinalHorizon/Objects/Weapons/Guns/Ammunition/Magazine/Rifles/ak74bake.rsi
     state: base
@@ -106,7 +106,7 @@
   available: false
   chatMessages: ["calls out!"]
   chatTriggers:
-  - opi2tgsd34e
+  - opi2tgsd34eh3
   icon:
     sprite: _FinalHorizon/Clothing/Shoes/Boots/sa_boots.rsi
     state: icon

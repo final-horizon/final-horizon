@@ -1,4 +1,6 @@
+using System.Linq;
 using Content.Server._Funkystation.ReagentFires.Systems;
+using Content.Server.Decals;
 using Content.Server.Fluids.Components;
 using Content.Server.Spreader;
 using Content.Shared.Chemistry;
@@ -42,6 +44,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private TurfSystem _turf = default!;
     [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private DecalSystem _decals = default!;
 
     [Dependency] private ReagentFireSystem _fireSystem = default!;
 
@@ -56,9 +59,72 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
 
         SubscribeLocalEvent<PuddleComponent, SpreadNeighborsEvent>(OnPuddleSpread);
         SubscribeLocalEvent<PuddleComponent, SlipEvent>(OnPuddleSlip);
+        SubscribeLocalEvent<PuddleDecalVisualsComponent, ComponentShutdown>(OnPuddleDecalShutdown);
 
         SubscribeLocalEvent<InventoryComponent, MoveEvent>(OnStepInPuddle);
     }
+
+private void TrySpawnPuddleDecal(EntityUid uid)
+{
+    if (!TryComp<PuddleDecalVisualsComponent>(uid, out var comp)
+        || comp.DecalIds.Count > 0
+        || comp.Decals.Count == 0)
+        return;
+
+    var coords = Transform(uid).Coordinates;
+    if (_transform.GetGrid(coords) is not { } gridUid)
+        return;
+
+    Color? color = null;
+    if (TryComp<PuddleComponent>(uid, out var puddle)
+        && _solutionContainerSystem.ResolveSolution(uid, puddle.SolutionName, ref puddle.Solution, out var solution))
+    {
+        color = solution.GetColor(_prototypeManager);
+    }
+
+    comp.GridUid = gridUid;
+
+    for (var i = 0; i < comp.Count; i++)
+    {
+        var jitter = new System.Numerics.Vector2(
+            _random.NextFloat(-comp.Spread, comp.Spread),
+            _random.NextFloat(-comp.Spread, comp.Spread));
+        var rotation = comp.RandomRotation ? _random.NextAngle() : Angle.Zero;
+
+        if (_decals.TryAddDecal(_random.Pick(comp.Decals),
+                coords.Offset(comp.Offset + jitter),
+                out var decalId,
+                color: color,
+                rotation: rotation,
+                zIndex: comp.ZIndex,
+                cleanable: comp.Cleanable))
+        {
+            comp.DecalIds.Add(decalId);
+        }
+    }
+}
+private void OnPuddleDecalShutdown(Entity<PuddleDecalVisualsComponent> entity, ref ComponentShutdown args)
+{
+    ClearPuddleDecals(entity.Comp);
+}
+
+public override void RemovePuddleDecal(EntityUid uid)
+{
+    if (TryComp<PuddleDecalVisualsComponent>(uid, out var comp))
+        ClearPuddleDecals(comp);
+}
+private void ClearPuddleDecals(PuddleDecalVisualsComponent comp)
+{
+    if (comp.GridUid is { } gridUid)
+    {
+        foreach (var id in comp.DecalIds)
+        {
+            _decals.RemoveDecal(gridUid, id);
+        }
+    }
+
+    comp.DecalIds.Clear();
+}
 
     private void OnStepInPuddle(Entity<InventoryComponent> ent, ref MoveEvent args)
     {
@@ -312,6 +378,8 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             EnsureComp<ActiveEdgeSpreaderComponent>(puddleUid);
         }
 
+        TrySpawnPuddleDecal(puddleUid);
+
         if (!sound)
         {
             return true;
@@ -472,6 +540,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     public override bool TrySpillAt(TileRef tileRef, Solution solution, out EntityUid puddleUid, bool sound = true,
         bool tileReact = true)
     {
+        Log.Info($"TrySpillAt: {string.Join(", ", solution.Contents.Select(r => $"{r.Reagent.Prototype} {r.Quantity}"))}");
         if (solution.Volume <= 0)
         {
             puddleUid = EntityUid.Invalid;
@@ -528,7 +597,10 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         }
 
         var coords = _map.GridTileToLocal(gridId, mapGrid, tileRef.GridIndices);
-        puddleUid = Spawn("Puddle", coords);
+        var prototype = solution.Contents.Any(r => r.Reagent.Prototype == "Blood")
+            ? "BloodDecalPuddle"
+            : "Puddle";
+        puddleUid = Spawn(prototype, coords);
         EnsureComp<PuddleComponent>(puddleUid);
         if (TryAddSolution(puddleUid, solution, sound))
         {
@@ -540,7 +612,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
 
     #endregion
 
-    public bool TryGetPuddle(TileRef tile, out EntityUid puddleUid)
+    public override bool TryGetPuddle(TileRef tile, out EntityUid puddleUid)
     {
         puddleUid = EntityUid.Invalid;
 
@@ -562,6 +634,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
 
         return false;
     }
+
 
     // Funky edit - handle reagent fire
     protected override void OnSolutionUpdate(Entity<PuddleComponent> entity, ref SolutionChangedEvent args)
