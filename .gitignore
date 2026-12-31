@@ -309,3 +309,6 @@ Resources/MapImages
 
 # Direnv stuff
 .direnv/
+
+# dallas/FH specific publish script
+PUBLISH_FH.ps1
