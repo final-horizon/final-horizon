@@ -209,6 +209,7 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: context
   - type: Appearance
   - type: Clickable
   - type: Transform

@@ -99,6 +99,7 @@
   - type: TimedDespawn
     lifetime: 10
   - type: ESViewconeOccludable # FH
+  - type: BulletholeGenerator
 
 - type: entity
   id: BaseBulletTrigger # Trigger-on-collide bullets

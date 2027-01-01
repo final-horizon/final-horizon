@@ -27,7 +27,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
-
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 - type: playTimeTracker
   id: USMCPlatoonLeader
 
@@ -74,6 +81,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCTeamLeader
@@ -121,6 +136,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCMachineGunner
@@ -167,6 +190,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCMedic
@@ -215,6 +246,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCSniper
@@ -262,6 +301,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCRTO
@@ -308,6 +355,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCRifleMan
@@ -354,6 +409,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCGrenadier
@@ -400,6 +463,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCAntiTank
@@ -443,6 +514,14 @@
       - type: GameFactionMember
         faction: Nato
         factionName: "United States Marine Corp"
+      - type: Speech
+        allowedEmotes:
+        - FHEnglishGrenade
+        - FHEnglishReloading
+        - FHEnglishIntimidate
+        - FHEnglishKill
+        - FHEnglishMandown
+        - FHEnglishMoving
 
 - type: playTimeTracker
   id: USMCReservist

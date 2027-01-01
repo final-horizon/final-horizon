@@ -27,6 +27,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRTeamLeader
@@ -57,6 +65,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRMachineGunner
@@ -87,6 +103,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRMedic
@@ -117,6 +141,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRRifleMan
@@ -147,6 +179,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRSniper
@@ -177,6 +217,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRRTO
@@ -207,6 +255,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRAutoRifleMan
@@ -237,6 +293,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: job
   id: USSRGrenadier
@@ -267,6 +331,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 
 - type: job
@@ -297,6 +369,14 @@
       - type: GameFactionMember
         faction: Warpact
         factionName: "Soviet Army"
+      - type: Speech
+        allowedEmotes:
+        - FHRussianGrenade
+        - FHRussianReloading
+        - FHRussianIntimidate
+        - FHRussianKill
+        - FHRussianMandown
+        - FHRussianMoving
 
 - type: playTimeTracker
   id: USSRPlatoonLeader

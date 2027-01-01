@@ -10,6 +10,7 @@ using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
+using Content.Shared.Decals;
 
 namespace Content.Client._Funkystation.WallStains;
 
@@ -43,7 +44,15 @@ public sealed partial class WallStainOverlay : Overlay
     private readonly HashSet<EntityUid> _tempEntities = [];
     private readonly HashSet<EntityUid> _intersectingEntities = [];
     private readonly OverlayResourceCache<CachedResources> _resources = new();
-
+    private static readonly ProtoId<DecalPrototype>[] StainDecals =
+    {
+        "RMCDecalBloodFloor0",
+        "RMCDecalBloodFloor2",
+        "RMCDecalBloodFloor3",
+        "RMCDecalBloodFloor4",
+        "RMCDecalBloodFloor5",
+        "RMCDecalBloodFloor6"
+    };
     private const float DblPixelsPerMeter = 2f * EyeManager.PixelsPerMeter;
 
     public WallStainOverlay()
@@ -165,27 +174,10 @@ public sealed partial class WallStainOverlay : Overlay
             if (!_transformQuery.TryGetComponent(uid, out var xform))
                 continue;
 
-            var state = string.IsNullOrEmpty(stain.StainState) ? "splatter" : stain.StainState;
-            var rsiSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Effects/crayondecals.rsi"), state);
-
-            Texture? texture;
-            try
-            {
-                texture = _spriteSystem.GetFrame(rsiSpec, realTime);
-            }
-            catch (Exception)
-            {
-                try
-                {
-                    var fallbackSpec = new SpriteSpecifier.Rsi(new ResPath("/Textures/Effects/crayondecals.rsi"), "splatter");
-                    texture = _spriteSystem.GetFrame(fallbackSpec, realTime);
-                }
-                catch (Exception)
-                {
-                    continue;
-                }
-            }
-
+            var decalId = StainDecals[Math.Abs(uid.Id % StainDecals.Length)];
+            if (!_prototypeManager.TryIndex(decalId, out var decal))
+                continue;
+            var texture = _spriteSystem.Frame0(decal.Sprite);
             var convertedTextureWidth = texture.Width / DblPixelsPerMeter;
             var convertedTextureHeight = texture.Height / DblPixelsPerMeter;
 
@@ -197,11 +189,11 @@ public sealed partial class WallStainOverlay : Overlay
 
             if (stain.Direction.Y != 0)
             {
-                scaleX = 2.2f;
+                scaleX = 2f;
             }
             else if (stain.Direction.X != 0)
             {
-                scaleY = 2.2f;
+                scaleY = 1.5f;
             }
 
             var rect = new Box2(-convertedTextureWidth * scaleX, -convertedTextureHeight * scaleY, convertedTextureWidth * scaleX, convertedTextureHeight * scaleY);

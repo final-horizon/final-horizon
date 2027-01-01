@@ -33,6 +33,8 @@ public sealed class EmotesUIController : UIController, IOnStateChanged<GameplayS
                 new SpriteSpecifier.Rsi(new ResPath("/Textures/Clothing/Hands/Gloves/latex.rsi"), "icon")),
             [EmoteCategory.Vocal] = ("emote-menu-category-vocal",
                 new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Emotes/vocal.png"))),
+            [EmoteCategory.Faction] = ("emote-menu-category-faction",
+                new SpriteSpecifier.Rsi(new ResPath("/Textures/_FinalHorizon/Interface/Misc/EmotesIcon.rsi"), "icon")),
         };
 
     public void OnStateEntered(GameplayState state)

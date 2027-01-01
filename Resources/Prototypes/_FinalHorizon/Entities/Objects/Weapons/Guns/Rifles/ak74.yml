@@ -37,6 +37,10 @@
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/_FinalHorizon/Weapons/Guns/Cock/ak74_cock.ogg
+    soundBoltClosed:
+      path: /Audio/_FinalHorizon/Weapons/Guns/Close/ak74_boltrelease.ogg
+    soundBoltOpened:
+      path: /Audio/_FinalHorizon/Weapons/Guns/Open/ak74_boltback.ogg
     canActivateInhand: false
   - type: ContainerContainer
     containers:

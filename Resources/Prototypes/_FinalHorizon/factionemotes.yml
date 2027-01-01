@@ -1,0 +1,148 @@
+- type: emote
+  id: FHEnglishGrenade
+  name: Grenade
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - grenade
+  - nade
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Grenades/m67.rsi
+    state: icon
+
+- type: emote
+  id: FHEnglishReloading
+  name: Reloading
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - reloads
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Guns/Ammunition/Magazine/Rifles/m16.rsi
+    state: base
+
+- type: emote
+  id: FHEnglishMoving
+  name: Moving
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opi2t34e
+  icon:
+    sprite: _FinalHorizon/Clothing/Shoes/Boots/sa_boots.rsi
+    state: icon
+
+- type: emote
+  id: FHEnglishMandown
+  name: Mandown
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opi2t343
+  icon:
+    sprite: _FinalHorizon/Clothing/Head/Helmets/m1_medic.rsi
+    state: icon
+
+- type: emote
+  id: FHEnglishIntimidate
+  name: Intimidate
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opi2t33
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Guns/Rifles/m16a1.rsi
+    state: icon
+
+- type: emote
+  id: FHEnglishKill
+  name: Kill
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opi2t34fg
+  icon:
+    sprite: Effects/crayondecals.rsi
+    state: x
+
+# ru
+
+
+- type: emote
+  id: FHRussianGrenade
+  name: Grenade
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - 643264364
+  - 345345
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Grenades/rdg5.rsi
+    state: icon
+
+- type: emote
+  id: FHRussianReloading
+  name: Reloading
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - 253235253253
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Guns/Ammunition/Magazine/Rifles/ak74bake.rsi
+    state: base
+
+- type: emote
+  id: FHRussianMoving
+  name: Moving
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opi2tgsd34eh3
+  icon:
+    sprite: _FinalHorizon/Clothing/Shoes/Boots/sa_boots.rsi
+    state: icon
+
+- type: emote
+  id: FHRussianMandown
+  name: Mandown
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opidgf2t343
+  icon:
+    sprite: _FinalHorizon/Clothing/Head/Helmets/ssh68_medic.rsi
+    state: icon
+
+- type: emote
+  id: FHRussianIntimidate
+  name: Intimidate
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opigwer2t33
+  icon:
+    sprite: _FinalHorizon/Objects/Weapons/Guns/Rifles/ak74.rsi
+    state: icon
+
+- type: emote
+  id: FHRussianKill
+  name: Kill
+  category: Faction
+  available: false
+  chatMessages: ["calls out!"]
+  chatTriggers:
+  - opiqg432t34fg
+  icon:
+    sprite: Effects/crayondecals.rsi
+    state: x

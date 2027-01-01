@@ -1,0 +1,105 @@
+- type: entity
+  name: blood puddle
+  parent: SolutionTile
+  id: BloodDecalPuddle
+  description: A puddle of blood.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Clickable
+  - type: Transform
+    noRot: true
+    anchored: true
+  - type: PuddleDecalVisuals
+    decals:
+    - RMCDecalBloodFloor0
+    - RMCDecalBloodFloor2
+    - RMCDecalBloodFloor3
+    - RMCDecalBloodFloor4
+    - RMCDecalBloodFloor5
+    - RMCDecalBloodFloor6
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      slipFixture:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        mask:
+        - ItemMask
+        layer:
+        - SlipLayer
+        hard: false
+  - type: Puddle
+  - type: Solution
+    id: puddle
+  - type: MixableSolution
+    solution: puddle
+    overflowVolume: 50
+  - type: Appearance
+  - type: ActiveEdgeSpreader
+  - type: EdgeSpreader
+    id: Puddle
+  - type: StepTrigger
+  - type: ExaminableSolution
+    solution: puddle
+    locVolume: "examinable-solution-on-examine-volume-puddle"
+  - type: DrawableSolution
+    solution: puddle
+
+
+
+- type: decal
+  abstract: true
+  id: RMCDecalBloodBase
+  tags: ["station", "markings"]
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor0
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-0
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor1
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-1
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor2
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-2
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor3
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-3
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor4
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-4
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor5
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-5
+
+- type: decal
+  parent: RMCDecalBloodBase
+  id: RMCDecalBloodFloor6
+  sprite:
+    sprite: Fluids\smear.rsi
+    state: smear-6

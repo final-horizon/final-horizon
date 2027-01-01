@@ -412,4 +412,13 @@ public abstract partial class SharedPuddleSystem : EntitySystem
         bool tileReact = true);
 
     #endregion Spill
+
+    public virtual bool TryGetPuddle(TileRef tile, out EntityUid puddleUid)
+    {
+        puddleUid = EntityUid.Invalid;
+        return false;
+    }
+
+    public virtual void RemovePuddleDecal(EntityUid uid) { }
+
 }

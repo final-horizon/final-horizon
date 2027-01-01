@@ -1,3 +1,4 @@
+using System.Linq;
 using System.Numerics;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
@@ -9,6 +10,7 @@ using Content.Shared.Popups;
 using Content.Shared.Timing;
 using Content.Shared.Weapons.Melee;
 using Robust.Shared.Audio.Systems;
+using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
@@ -53,11 +55,33 @@ public abstract class SharedAbsorbentSystem : EntitySystem
 
     private void OnAfterInteract(Entity<AbsorbentComponent> ent, ref AfterInteractEvent args)
     {
-        if (!args.CanReach || args.Handled || args.Target is not { } target)
+        if (!args.CanReach || args.Handled)
             return;
 
-        Mop(ent, args.User, target);
-        args.Handled = true;
+        if (args.Target is { } target)
+        {
+            Mop(ent, args.User, target);
+            args.Handled = true;
+            return;
+        }
+
+        // Puddles without a sprite can't be clicked, so find them by tile.
+        if (TryGetTileRef(args.ClickLocation, out var tileRef)
+            && Puddle.TryGetPuddle(tileRef, out var puddle))
+        {
+            Mop(ent, args.User, puddle);
+            args.Handled = true;
+        }
+    }
+
+    private bool TryGetTileRef(EntityCoordinates coordinates, out TileRef tileRef)
+    {
+        tileRef = default;
+        var gridUid = _transform.GetGrid(coordinates);
+
+        return gridUid != null
+               && TryComp<MapGridComponent>(gridUid, out var mapGrid)
+               && _mapSystem.TryGetTileRef(gridUid.Value, mapGrid, coordinates, out tileRef);
     }
 
     private void OnAbsorbentSolutionChange(Entity<AbsorbentComponent> ent, ref SolutionChangedEvent args)
@@ -329,6 +353,10 @@ public abstract class SharedAbsorbentSystem : EntitySystem
                 Puddle.DoTileReactions(tileRef, absorberSplit);
             }
             SolutionContainer.AddSolution(puddle.Solution.Value, absorberSplit);
+
+            // The puddle stays behind as water, so remove the decal once the blood is gone.
+            if (!puddleSolution.Contents.Any(r => r.Reagent.Prototype == "Blood"))
+                Puddle.RemovePuddleDecal(target);
         }
         else
         {
